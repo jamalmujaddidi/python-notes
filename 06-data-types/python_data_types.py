@@ -633,3 +633,66 @@ print(emoji)
 # Important:
 # Even "1234" is a string, not an integer,
 # because it is enclosed in quotation marks.
+
+
+# ---------------------------
+# Multiline Strings
+# ---------------------------
+
+text = """Python
+Programming
+Language"""
+
+print(text)
+# Output:
+# Python
+# Programming
+# Language
+
+
+# ---------------------------
+# Checking String Type
+# ---------------------------
+
+name = "John Smith"
+
+print(type(name))
+# Output:
+# <class 'str'>
+
+
+# ============================================================
+# 4. FUNCTIONS AND METHODS
+# ============================================================
+
+# Function:
+#
+# A function is a reusable block of code that performs
+# a particular task.
+#
+# General-purpose functions can be called directly by name.
+
+
+print("Hello")
+# Output:
+# Hello
+
+print(len("Python"))
+# Output:
+# 6
+
+print(type(10))
+# Output:
+# <class 'int'>
+
+
+# Common built-in functions:
+#
+# print()
+# len()
+# type()
+# input()
+# abs()
+# max()
+# min()
+# sum()
