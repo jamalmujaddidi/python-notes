@@ -696,3 +696,56 @@ print(type(10))
 # max()
 # min()
 # sum()
+
+
+# ---------------------------
+# Methods
+# ---------------------------
+
+# A method is a function associated with an object.
+#
+# Methods are commonly called using dot notation:
+#
+# object.method()
+
+
+name = "John"
+
+print(name.upper())
+# Output:
+# JOHN
+
+print(name.lower())
+# Output:
+# john
+
+print(name.replace("J", "K"))
+# Output:
+# Kohn
+
+
+# A method is called on an object:
+
+name.upper()          # Correct
+"python".upper()      # Correct
+
+# Calling a string method without an object is incorrect:
+#
+# upper()
+#
+# NameError: name 'upper' is not defined
+
+
+# Easy way to remember:
+#
+# Function:
+# print()
+# len()
+# type()
+# input()
+#
+# Method:
+# text.upper()
+# text.lower()
+# text.split()
+# numbers.append()
