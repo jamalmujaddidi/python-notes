@@ -809,3 +809,56 @@ print(ord("A"))
 print(chr(65))
 # Output:
 # A
+
+
+# ============================================================
+# 6. STRING OPERATORS
+# ============================================================
+
+
+# ---------------------------
+# Concatenation (+)
+# ---------------------------
+
+# Joins two or more strings together.
+
+first_name = "John"
+last_name = "Smith"
+
+print(first_name + " " + last_name)
+# Output:
+# John Smith
+
+
+# ---------------------------
+# Repetition (*)
+# ---------------------------
+
+# Repeats a string a specified number of times.
+
+print("Hi " * 3)
+# Output:
+# Hi Hi Hi
+
+
+# ---------------------------
+# String Indexing
+# ---------------------------
+
+# Indexing accesses an individual character.
+#
+# Positive indexing starts from 0 and moves left to right.
+#
+# String:  P  y  t  h  o  n
+# Index:   0  1  2  3  4  5
+
+
+word = "Python"
+
+print(word[0])
+# Output:
+# P
+
+print(word[3])
+# Output:
+# h
