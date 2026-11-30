@@ -749,3 +749,63 @@ name.upper()          # Correct
 # text.lower()
 # text.split()
 # numbers.append()
+
+
+# ============================================================
+# 5. STRING FUNCTIONS
+# ============================================================
+
+# Strings support built-in functions, operators and methods.
+#
+# Functions:
+# General-purpose functions.
+#
+# Operators:
+# Symbols used to perform operations.
+#
+# Methods:
+# Functions associated with string objects.
+
+
+# ---------------------------
+# len()
+# ---------------------------
+
+# Returns the number of characters in a string.
+#
+# Spaces and punctuation are also counted.
+
+text = "Python"
+
+print(len(text))
+# Output:
+# 6
+
+
+text = "Hello World!"
+
+print(len(text))
+# Output:
+# 12
+
+
+# ---------------------------
+# ord()
+# ---------------------------
+
+# Returns the Unicode code point of a single character.
+
+print(ord("A"))
+# Output:
+# 65
+
+
+# ---------------------------
+# chr()
+# ---------------------------
+
+# Returns the character represented by a Unicode code point.
+
+print(chr(65))
+# Output:
+# A
