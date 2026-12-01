@@ -862,3 +862,66 @@ print(word[0])
 print(word[3])
 # Output:
 # h
+
+
+# ---------------------------
+# Negative Indexing
+# ---------------------------
+
+# Negative indexing starts from -1 and moves right to left.
+#
+# String:  P   y   t   h   o   n
+# Index:  -6  -5  -4  -3  -2  -1
+
+
+print(word[-1])
+# Output:
+# n
+
+print(word[-2])
+# Output:
+# o
+
+print(word[-6])
+# Output:
+# P
+
+
+# ---------------------------
+# String Slicing
+# ---------------------------
+
+# Slicing extracts a portion of a sequence.
+#
+# Syntax:
+#
+# string[start : stop : step]
+#
+# start -> Index where slicing begins.
+# stop  -> Index where slicing ends (excluded).
+# step  -> Number of positions to move at a time.
+
+
+name = "Python"
+
+print(name[2:5])
+# Output:
+# tho
+
+print(name[2:])
+# Output:
+# thon
+
+print(name[:])
+# Output:
+# Python
+
+print(name[:5])
+# Output:
+# Pytho
+
+
+# Important:
+#
+# Start index is included.
+# Stop index is excluded.
