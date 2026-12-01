@@ -925,3 +925,64 @@ print(name[:5])
 #
 # Start index is included.
 # Stop index is excluded.
+
+
+# ---------------------------
+# Membership Operators
+# ---------------------------
+
+# in     -> Checks whether a substring exists.
+# not in -> Checks whether a substring does not exist.
+
+
+name = "John Smith"
+
+print("John" in name)
+# Output:
+# True
+
+print("mith" in name)
+# Output:
+# True
+
+print("abc" in name)
+# Output:
+# False
+
+print("Smith" in name)
+# Output:
+# True
+
+print("Ali" not in name)
+# Output:
+# True
+
+
+# ---------------------------
+# String Comparison Operators
+# ---------------------------
+
+# Strings support:
+#
+# ==
+# !=
+# <
+# >
+# <=
+# >=
+#
+# Python compares strings lexicographically,
+# using Unicode code points.
+
+
+print("apple" == "apple")
+# Output:
+# True
+
+print("A" == "a")
+# Output:
+# False
+
+print("apple" < "banana")
+# Output:
+# True
