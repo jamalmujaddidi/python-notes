@@ -986,3 +986,61 @@ print("A" == "a")
 print("apple" < "banana")
 # Output:
 # True
+
+
+# ============================================================
+# 7. STRING METHODS
+# ============================================================
+
+# String methods belong to string objects.
+#
+# Important:
+# Strings are immutable.
+# String methods that appear to modify a string return
+# a new string rather than changing the original object.
+
+
+# ---------------------------
+# Case Conversion Methods
+# ---------------------------
+
+
+# upper()
+# Converts all letters to uppercase.
+
+text = "python"
+
+print(text.upper())
+# Output:
+# PYTHON
+
+
+# lower()
+# Converts all letters to lowercase.
+
+text = "PYTHON"
+
+print(text.lower())
+# Output:
+# python
+
+
+# title()
+# Converts the first character of each word to uppercase.
+
+text = "python programming"
+
+print(text.title())
+# Output:
+# Python Programming
+
+
+# capitalize()
+# Converts the first character of the string to uppercase
+# and the remaining characters to lowercase.
+
+text = "python programming"
+
+print(text.capitalize())
+# Output:
+# Python programming
