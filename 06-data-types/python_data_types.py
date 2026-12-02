@@ -1044,3 +1044,54 @@ text = "python programming"
 print(text.capitalize())
 # Output:
 # Python programming
+
+
+# ---------------------------
+# Removing Characters
+# ---------------------------
+
+# strip()  -> Removes specified characters from both ends.
+# lstrip() -> Removes specified characters from the left.
+# rstrip() -> Removes specified characters from the right.
+#
+# If no argument is provided, whitespace is removed.
+
+
+text = "$Python$"
+
+print(text.strip("$"))
+# Output:
+# Python
+
+print(text.lstrip("$"))
+# Output:
+# Python$
+
+print(text.rstrip("$"))
+# Output:
+# $Python
+
+
+# ---------------------------
+# replace()
+# ---------------------------
+
+# Replaces occurrences of a substring with another substring.
+
+text = "I like Java"
+
+print(text.replace("Java", "Python"))
+# Output:
+# I like Python
+
+text1 = "He is a student"
+
+print (text1.replace("student", "teacher"))
+# output:
+# He is a teacher
+
+food = "I love pizza"
+
+print (food.replace("pizza", "burger"))
+# output:
+# I love burger
