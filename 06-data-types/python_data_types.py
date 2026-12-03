@@ -1095,3 +1095,65 @@ food = "I love pizza"
 print (food.replace("pizza", "burger"))
 # output:
 # I love burger
+
+# ---------------------------
+# count()
+# ---------------------------
+
+# Returns the number of non-overlapping occurrences
+# of a substring.
+
+text = "banana"
+
+print(text.count("a"))
+# Output:
+# 3
+
+print(text.count("an"))
+# Output:
+# 2
+
+# Important:
+# count("") returns len(string) + 1.
+
+text = "Python"
+
+print(text.count(""))
+# Output:
+# 7
+
+
+# ---------------------------
+# startswith()
+# ---------------------------
+
+# Checks whether a string starts with a specified prefix.
+
+text = "Python"
+
+print(text.startswith("Py"))
+# Output:
+# True
+
+
+# ---------------------------
+# split()
+# ---------------------------
+
+# Splits a string into a list of substrings.
+#
+# The separator is optional.
+# If omitted, consecutive whitespace is treated as a separator.
+
+text = "Apple,Banana,Mango"
+
+print(text.split(","))
+# Output:
+# ['Apple', 'Banana', 'Mango']
+
+
+text = "Python Programming Language"
+
+print(text.split())
+# Output:
+# ['Python', 'Programming', 'Language']
