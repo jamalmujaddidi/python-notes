@@ -1157,3 +1157,65 @@ text = "Python Programming Language"
 print(text.split())
 # Output:
 # ['Python', 'Programming', 'Language']
+
+
+# ---------------------------
+# join()
+# ---------------------------
+
+# Joins strings from an iterable into a single string.
+#
+# The string on which join() is called acts as the separator.
+
+
+fruits = ["Apple", "Banana", "Mango"]
+
+print(", ".join(fruits))
+# Output:
+# Apple, Banana, Mango
+
+
+# ---------------------------
+# Validation Methods
+# ---------------------------
+
+
+# isalpha()
+# Returns True if all characters are alphabetic
+# and the string is not empty.
+
+text = "Python"
+
+print(text.isalpha())
+# Output:
+# True
+
+
+# isdigit()
+# Returns True if all characters are digits
+# and the string is not empty.
+
+number = "12345"
+
+print(number.isdigit())
+# Output:
+# True
+
+# Important:
+# The value must be a string.
+#
+# "12345".isdigit() -> True
+#
+# 12345.isdigit() is invalid syntax because
+# 12345 is an integer, not a string.
+
+
+# isalnum()
+# Returns True if all characters are alphabetic
+# or numeric and the string is not empty.
+
+mix = "Python123"
+
+print(mix.isalnum())
+# Output:
+# True
