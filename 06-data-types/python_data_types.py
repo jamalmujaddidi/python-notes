@@ -1219,3 +1219,71 @@ mix = "Python123"
 print(mix.isalnum())
 # Output:
 # True
+
+
+
+# ============================================================
+# 8. LISTS (list)
+# ============================================================
+
+# A list is a built-in Python data type used to store
+# an ordered collection of elements.
+#
+# Lists are:
+#
+# 1. Mutable
+# 2. Ordered
+# 3. Indexed
+# 4. Able to contain duplicate elements
+# 5. Able to contain different data types
+# 6. Dynamic and resizable
+
+
+# ---------------------------
+# Characteristics of Lists
+# ---------------------------
+
+# Mutable:
+# Elements can be changed, added or removed.
+
+# Ordered:
+# Elements maintain their insertion order.
+
+# Indexed:
+# Elements can be accessed using positive and negative indexes.
+
+# Duplicate values:
+# The same element can appear more than once.
+
+# Heterogeneous:
+# A list can store different data types.
+
+# Dynamic:
+# A list can grow or shrink during program execution.
+
+# ---------------------------
+# Creating Lists
+# ---------------------------
+
+
+# 1. Using Square Brackets
+
+a = [1, 2, 3]
+
+print(a)
+# Output:
+# [1, 2, 3]
+
+
+b = ["apple", "banana"]
+
+print(b)
+# Output:
+# ['apple', 'banana']
+
+
+c= ["apple", 1, 1.5, True]
+
+print (c)
+# Output:
+# ["apple", 1, 1.5, True]
