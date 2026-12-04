@@ -1287,3 +1287,55 @@ c= ["apple", 1, 1.5, True]
 print (c)
 # Output:
 # ["apple", 1, 1.5, True]
+
+
+# Empty list:
+
+numbers = []
+
+print(numbers)
+# Output:
+# []
+
+
+# 2. Using list() Constructor
+
+# list() creates a list from an iterable.
+
+a = list((1, 2, 3, "apple", 4.5))
+
+print(a)
+# Output:
+# [1, 2, 3, 'apple', 4.5]
+
+
+# Converting a string into a list:
+
+b = list("GFG")
+
+print(b)
+# Output:
+# ['G', 'F', 'G']
+
+
+# Empty list using list():
+
+numbers = list()
+
+print(numbers)
+# Output:
+# []
+
+
+# 3. Creating Lists with Repeated Elements
+
+a = [2] * 5
+b = [0] * 7
+
+print(a)
+# Output:
+# [2, 2, 2, 2, 2]
+
+print(b)
+# Output:
+# [0, 0, 0, 0, 0, 0, 0]
