@@ -1339,3 +1339,54 @@ print(a)
 print(b)
 # Output:
 # [0, 0, 0, 0, 0, 0, 0]
+
+
+# ============================================================
+# 9. LIST ELEMENTS
+# ============================================================
+
+# The individual values stored inside a list are called
+# elements or items.
+#
+# Elements are separated by commas.
+
+
+numbers = [10, 20, 30, 40]
+
+# Elements:
+# 10, 20, 30, 40
+
+
+# ---------------------------
+# Homogeneous Lists
+# ---------------------------
+
+# A homogeneous list contains elements of the same data type.
+
+numbers = [10, 20, 30, 40]
+
+names = ["John", "Smith", "Alex"]
+
+
+# ---------------------------
+# Heterogeneous Lists
+# ---------------------------
+
+# A heterogeneous list contains elements of different data types.
+
+data = [10, "Python", 3.5, True]
+
+
+# ---------------------------
+# Duplicate Elements
+# ---------------------------
+
+# Lists allow duplicate values.
+
+numbers = [10, 20, 10, 30, 20]
+
+print(numbers)
+# Output:
+# [10, 20, 10, 30, 20]
+
+# Duplicate values are separate elements with separate indexes.
