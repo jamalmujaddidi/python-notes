@@ -1390,3 +1390,76 @@ print(numbers)
 # [10, 20, 10, 30, 20]
 
 # Duplicate values are separate elements with separate indexes.
+
+
+# ---------------------------
+# Nested Lists
+# ---------------------------
+
+# A nested list contains another list as an element.
+
+a = [[1, 2], [3, 4]]
+
+print(a)
+# Output:
+# [[1, 2], [3, 4]]
+
+
+# ============================================================
+# 10. LIST INDEXING
+# ============================================================
+
+a = ["A", "B", "C", "D", "E"]
+
+
+# Positive indexing:
+#
+# Elements:  A  B  C  D  E
+# Indexes:   0  1  2  3  4
+
+print(a[0])
+# Output:
+# A
+
+print(a[2])
+# Output:
+# C
+
+print(a[4])
+# Output:
+# E
+
+
+# Negative indexing:
+#
+# Elements:  A   B   C   D   E
+# Indexes:  -5  -4  -3  -2  -1
+
+print(a[-1])
+# Output:
+# E
+
+print(a[-3])
+# Output:
+# C
+
+print(a[-5])
+# Output:
+# A
+
+
+# General syntax:
+#
+# list_name[index]
+
+
+numbers = [10, 20, 30, 40, 50]
+
+print(numbers[1])
+# Output:
+# 20
+
+
+# Important:
+# Accessing an invalid index raises IndexError.
+
