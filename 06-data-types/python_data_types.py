@@ -1463,3 +1463,68 @@ print(numbers[1])
 # Important:
 # Accessing an invalid index raises IndexError.
 
+
+
+# ============================================================
+# 11. LIST SLICING
+# ============================================================
+
+# Slicing extracts a portion of a list.
+#
+# Syntax:
+#
+# list[start : stop : step]
+#
+# start -> Index where slicing begins.
+# stop  -> Index where slicing ends (excluded).
+# step  -> Number of positions to move at a time.
+
+
+fruits = ["apple", "banana", "cherry", "orange", "mango"]
+
+
+# Basic slicing:
+
+print(fruits[1:4])
+# Output:
+# ['banana', 'cherry', 'orange']
+
+
+# Omitting start:
+
+print(fruits[:3])
+# Output:
+# ['apple', 'banana', 'cherry']
+
+
+# Omitting stop:
+
+print(fruits[2:])
+# Output:
+# ['cherry', 'orange', 'mango']
+
+
+# Omitting both:
+
+print(fruits[:])
+# Output:
+# ['apple', 'banana', 'cherry', 'orange', 'mango']
+
+
+# Using step:
+
+print(fruits[0:5:2])
+# Output:
+# ['apple', 'cherry', 'mango']
+#
+# Indexes selected:
+# 0 -> 2 -> 4
+
+
+# Negative step:
+
+print(fruits[::-1])
+# Output:
+# ['mango', 'orange', 'cherry', 'banana', 'apple']
+
+# A negative step moves through the list backward.
