@@ -1528,3 +1528,43 @@ print(fruits[::-1])
 # ['mango', 'orange', 'cherry', 'banana', 'apple']
 
 # A negative step moves through the list backward.
+
+
+
+# ============================================================
+# 12. MODIFYING LIST ELEMENTS
+# ============================================================
+
+# Lists are mutable.
+# Therefore, existing elements can be changed.
+
+
+# ---------------------------
+# Modifying One Element
+# ---------------------------
+
+a = [10, 20, 30, 40, 50]
+
+a[1] = 25
+
+print(a)
+# Output:
+# [10, 25, 30, 40, 50]
+
+
+# ---------------------------
+# Modifying Multiple Elements
+# ---------------------------
+
+# Slicing can replace multiple elements.
+
+fruits = ["apple", "banana", "cherry", "orange"]
+
+fruits[1:3] = ["mango", "grape"]
+
+print(fruits)
+# Output:
+# ['apple', 'mango', 'grape', 'orange']
+
+# Index 1: banana -> mango
+# Index 2: cherry -> grape
