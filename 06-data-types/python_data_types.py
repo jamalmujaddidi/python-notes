@@ -1618,3 +1618,60 @@ a.extend([3, 4])
 print(a)
 # Output:
 # [1, 2, 3, 4]
+
+
+# ---------------------------
+# Concatenation (+)
+# ---------------------------
+
+# Combines two lists and creates a new list.
+
+list1 = [1, 2]
+list2 = [3, 4]
+
+result = list1 + list2
+
+print(result)
+# Output:
+# [1, 2, 3, 4]
+
+
+# ============================================================
+# 14. REMOVING ELEMENTS FROM LISTS
+# ============================================================
+
+
+# ---------------------------
+# remove()
+# ---------------------------
+
+# Removes the first occurrence of the specified value.
+
+a = [1, 2, 3, 2]
+
+a.remove(2)
+
+print(a)
+# Output:
+# [1, 3, 2]
+
+
+# ---------------------------
+# pop()
+# ---------------------------
+
+# Removes and returns an element.
+#
+# If no index is specified, the last element is removed.
+
+a = [1, 2, 3]
+
+removed = a.pop()
+
+print(a)
+# Output:
+# [1, 2]
+
+print(removed)
+# Output:
+# 3
