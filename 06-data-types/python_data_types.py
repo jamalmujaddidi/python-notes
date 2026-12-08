@@ -1568,3 +1568,53 @@ print(fruits)
 
 # Index 1: banana -> mango
 # Index 2: cherry -> grape
+
+
+# ============================================================
+# 13. ADDING ELEMENTS TO LISTS
+# ============================================================
+
+
+# ---------------------------
+# append()
+# ---------------------------
+
+# Adds one element at the end of the list.
+
+a = [1, 2]
+
+a.append(3)
+
+print(a)
+# Output:
+# [1, 2, 3]
+
+
+# ---------------------------
+# insert()
+# ---------------------------
+
+# Adds an element at a specified position.
+
+a = [1, 3]
+
+a.insert(1, 2)
+
+print(a)
+# Output:
+# [1, 2, 3]
+
+
+# ---------------------------
+# extend()
+# ---------------------------
+
+# Adds multiple elements from an iterable.
+
+a = [1, 2]
+
+a.extend([3, 4])
+
+print(a)
+# Output:
+# [1, 2, 3, 4]
