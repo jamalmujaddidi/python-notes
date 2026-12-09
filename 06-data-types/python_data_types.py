@@ -1675,3 +1675,69 @@ print(a)
 print(removed)
 # Output:
 # 3
+
+
+# Removing an element using an index:
+
+a = [10, 20, 30, 40]
+
+x = a.pop(2)
+
+print(a)
+# Output:
+# [10, 20, 40]
+
+print(x)
+# Output:
+# 30
+
+
+# ---------------------------
+# del Statement
+# ---------------------------
+
+# Deletes an element at a specified index.
+
+a = [1, 2, 3]
+
+del a[1]
+
+print(a)
+# Output:
+# [1, 3]
+
+
+# Deleting a range:
+
+numbers = [10, 20, 30, 40, 50]
+
+del numbers[1:4]
+
+print(numbers)
+# Output:
+# [10, 50]
+
+
+# del can also delete the variable itself.
+
+
+# ---------------------------
+# clear()
+# ---------------------------
+
+# Removes all elements from a list.
+#
+# Important:
+# clear() returns None, not an empty list.
+
+a = [1, 2, 3]
+
+result = a.clear()
+
+print(a)
+# Output:
+# []
+
+print(result)
+# Output:
+# None
