@@ -1741,3 +1741,51 @@ print(a)
 print(result)
 # Output:
 # None
+
+
+
+# ============================================================
+# 15. BUILT-IN FUNCTIONS FOR LISTS
+# ============================================================
+
+# These are general-purpose Python built-in functions.
+# They are called directly, not using dot notation.
+
+
+# ---------------------------
+# len()
+# ---------------------------
+
+# Returns the number of elements.
+
+numbers = [10, 20, 30, 40]
+
+print(len(numbers))
+# Output:
+# 4
+
+
+# ---------------------------
+# max()
+# ---------------------------
+
+# Returns the largest element.
+
+numbers = [10, 25, 7, 40]
+
+print(max(numbers))
+# Output:
+# 40
+
+
+# ---------------------------
+# min()
+# ---------------------------
+
+# Returns the smallest element.
+
+numbers = [10, 25, 7, 40]
+
+print(min(numbers))
+# Output:
+# 7
