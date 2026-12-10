@@ -1859,3 +1859,59 @@ print(numbers)
 # List methods:
 # numbers.append(10)
 # numbers.remove(20)
+
+
+
+# ============================================================
+# 16. SEARCHING IN A LIST
+# ============================================================
+
+
+# ---------------------------
+# in Operator
+# ---------------------------
+
+# Checks whether an element exists in a list.
+
+fruits = ["apple", "banana", "orange"]
+
+print("banana" in fruits)
+# Output:
+# True
+
+
+# ---------------------------
+# not in Operator
+# ---------------------------
+
+# Checks whether an element does not exist in a list.
+
+print("mango" not in fruits)
+# Output:
+# True
+
+
+# ---------------------------
+# index()
+# ---------------------------
+
+# Returns the index of the first occurrence of a value.
+
+fruits = ["apple", "banana", "orange"]
+
+print(fruits.index("banana"))
+# Output:
+# 1
+
+
+# ---------------------------
+# count()
+# ---------------------------
+
+# Returns the number of times a value appears.
+
+fruits = ["apple", "banana", "orange", "banana"]
+
+print(fruits.count("banana"))
+# Output:
+# 2
