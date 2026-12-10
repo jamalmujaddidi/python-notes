@@ -1789,3 +1789,73 @@ numbers = [10, 25, 7, 40]
 print(min(numbers))
 # Output:
 # 7
+
+# ---------------------------
+# sum()
+# ---------------------------
+
+# Returns the sum of numeric elements.
+
+numbers = [10, 20, 30, 40]
+
+print(sum(numbers))
+# Output:
+# 100
+
+
+# ---------------------------
+# sorted()
+# ---------------------------
+
+# Returns a new sorted list.
+# It does not change the original list.
+
+numbers = [30, 10, 40, 20]
+
+result = sorted(numbers)
+
+print(result)
+# Output:
+# [10, 20, 30, 40]
+
+print(numbers)
+# Output:
+# [30, 10, 40, 20]
+
+
+# ---------------------------
+# list()
+# ---------------------------
+
+# Creates a list from an iterable.
+
+text = "Python"
+
+letters = list(text)
+
+print(letters)
+# Output:
+# ['P', 'y', 't', 'h', 'o', 'n']
+
+
+# Another example:
+
+numbers = list(range(1, 5))
+
+print(numbers)
+# Output:
+# [1, 2, 3, 4]
+
+
+# Important:
+# Built-in functions:
+# len(numbers)
+# max(numbers)
+# min(numbers)
+# sum(numbers)
+# sorted(numbers)
+# list("Python")
+#
+# List methods:
+# numbers.append(10)
+# numbers.remove(20)
