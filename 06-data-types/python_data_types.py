@@ -1915,3 +1915,45 @@ fruits = ["apple", "banana", "orange", "banana"]
 print(fruits.count("banana"))
 # Output:
 # 2
+
+
+# ============================================================
+# 17. COPYING LISTS
+# ============================================================
+
+# copy() creates a shallow copy of a list.
+#
+# The original list and copied list are separate list objects.
+
+
+numbers = [1, 2, 3]
+
+new_numbers = numbers.copy()
+
+new_numbers[0] = 100
+
+print(numbers)
+# Output:
+# [1, 2, 3]
+
+print(new_numbers)
+# Output:
+# [100, 2, 3]
+
+
+# Important:
+# copy() is a shallow copy.
+# For nested lists, inner mutable objects are still shared.
+
+
+# ============================================================
+# 18. ITERATING OVER LISTS
+# ============================================================
+
+# Iteration means accessing elements one by one,
+# usually using a loop.
+
+
+# ---------------------------
+# Using a for Loop
+# ---------------------------
