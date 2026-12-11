@@ -1957,3 +1957,57 @@ print(new_numbers)
 # ---------------------------
 # Using a for Loop
 # ---------------------------
+
+fruits = ["apple", "banana", "cherry"]
+
+for fruit in fruits:
+    print(fruit)
+
+# Output:
+# apple
+# banana
+# cherry
+
+
+# During iteration:
+#
+# fruit = "apple"
+# fruit = "banana"
+# fruit = "cherry"
+
+
+# ---------------------------
+# Using enumerate()
+# ---------------------------
+
+# enumerate() provides both the index and the element.
+
+fruits = ["apple", "banana", "orange"]
+
+for index, fruit in enumerate(fruits):
+    print(index, fruit)
+
+# Output:
+# 0 apple
+# 1 banana
+# 2 orange
+
+
+# ---------------------------
+# Using a while Loop
+# ---------------------------
+
+# A while loop can iterate through a list using indexes.
+
+fruits = ["apple", "banana", "orange"]
+
+i = 0
+
+while i < len(fruits):
+    print(fruits[i])
+    i += 1
+
+# Output:
+# apple
+# banana
+# orange
