@@ -2059,3 +2059,60 @@ print(a)
 # Basic syntax:
 #
 # [expression for item in iterable]
+
+
+# ---------------------------
+# Basic List Comprehension
+# ---------------------------
+
+numbers = [1, 2, 3, 4]
+
+squares = [number ** 2 for number in numbers]
+
+print(squares)
+# Output:
+# [1, 4, 9, 16]
+
+
+# ---------------------------
+# Using an Expression
+# ---------------------------
+
+numbers = [1, 2, 3, 4]
+
+doubled = [number * 2 for number in numbers]
+
+print(doubled)
+# Output:
+# [2, 4, 6, 8]
+
+
+# ---------------------------
+# List Comprehension with if
+# ---------------------------
+
+numbers = [1, 2, 3, 4, 5, 6]
+
+even_numbers = [
+    number for number in numbers if number % 2 == 0
+]
+
+print(even_numbers)
+# Output:
+# [2, 4, 6]
+
+
+# ---------------------------
+# List Comprehension with if-else
+# ---------------------------
+
+numbers = [1, 2, 3, 4]
+
+result = [
+    "even" if number % 2 == 0 else "odd"
+    for number in numbers
+]
+
+print(result)
+# Output:
+# ['odd', 'even', 'odd', 'even']
