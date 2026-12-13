@@ -2011,3 +2011,51 @@ while i < len(fruits):
 # apple
 # banana
 # orange
+
+
+# ============================================================
+# 19. NESTED LISTS
+# ============================================================
+
+# A nested list is a list containing one or more lists.
+#
+# Nested lists can represent matrices and tabular data.
+
+
+a = [[1, 2], [3, 4]]
+
+print(a[0])
+# Output:
+# [1, 2]
+
+print(a[1][0])
+# Output:
+# 3
+
+
+# Explanation:
+#
+# a[0]    -> First inner list
+# a[1]    -> Second inner list
+# a[1][0] -> First element of the second inner list
+
+
+# Even this is a nested list:
+
+a = [[1, 2]]
+
+print(a)
+# Output:
+# [[1, 2]]
+
+
+# ============================================================
+# 20. LIST COMPREHENSION
+# ============================================================
+
+# List comprehension is a concise way to create a new list
+# from an existing iterable.
+#
+# Basic syntax:
+#
+# [expression for item in iterable]
