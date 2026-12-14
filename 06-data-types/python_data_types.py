@@ -2161,3 +2161,47 @@ numbers = 10, 20, 30
 print(type(numbers))
 # Output:
 # <class 'tuple'>
+
+
+# ---------------------------
+# Empty Tuple
+# ---------------------------
+
+tup = ()
+
+print(tup)
+# Output:
+# ()
+
+
+# ---------------------------
+# Single-Element Tuple
+# ---------------------------
+
+# A trailing comma is required.
+
+x = (10,)
+
+print(type(x))
+# Output:
+# <class 'tuple'>
+
+
+# Without the comma:
+
+x = (10)
+
+print(type(x))
+# Output:
+# <class 'int'>
+
+
+# ---------------------------
+# Tuple from a String
+# ---------------------------
+
+tup = tuple("Geeks")
+
+print(tup)
+# Output:
+# ('G', 'e', 'e', 'k', 's')
