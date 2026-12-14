@@ -2116,3 +2116,48 @@ result = [
 print(result)
 # Output:
 # ['odd', 'even', 'odd', 'even']
+
+
+# ============================================================
+# 21. TUPLES (tuple)
+# ============================================================
+
+# A tuple is an ordered, indexed and immutable collection.
+#
+# Characteristics:
+#
+# 1. Ordered
+# 2. Indexed
+# 3. Heterogeneous
+# 4. Allows duplicate elements
+# 5. Immutable
+#
+# Unlike lists, tuple elements cannot be reassigned,
+# added or removed after creation.
+#
+# Note:
+# A tuple can contain mutable objects, such as a list.
+# Those inner objects may still be modified.
+
+
+# ---------------------------
+# Creating Tuples
+# ---------------------------
+
+# Using parentheses:
+
+numbers = (10, 20, 30)
+
+print(numbers)
+# Output:
+# (10, 20, 30)
+
+
+# Parentheses are not required.
+# The comma makes the tuple.
+
+numbers = 10, 20, 30
+
+print(type(numbers))
+# Output:
+# <class 'tuple'>
