@@ -2250,3 +2250,61 @@ print(fruits[-1])
 
 
 
+# ============================================================
+# 23. TUPLE PACKING AND UNPACKING
+# ============================================================
+
+# ---------------------------
+# Tuple Packing
+# ---------------------------
+
+# Packing means combining multiple values into one tuple.
+
+person = "John Smith", 25, "Python"
+
+print(person)
+# Output:
+# ('John Smith', 25, 'Python')
+
+# Parentheses are optional.
+# Commas create the tuple.
+
+
+# ---------------------------
+# Tuple Unpacking
+# ---------------------------
+
+# Unpacking means assigning tuple elements to separate variables.
+
+person = ("John Smith", 25, "Python")
+
+name, age, language = person
+
+print(name)
+# Output:
+# John Smith
+
+print(age)
+# Output:
+# 25
+
+print(language)
+# Output:
+# Python
+
+
+# Important:
+# The number of variables must normally match
+# the number of elements.
+
+
+a, b, c = (1, 2, 3)
+
+# Correct
+
+
+# The following would produce ValueError:
+#
+# a, b = (1, 2, 3)
+
+
