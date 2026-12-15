@@ -2205,3 +2205,48 @@ tup = tuple("Geeks")
 print(tup)
 # Output:
 # ('G', 'e', 'e', 'k', 's')
+
+
+# ---------------------------
+# Tuple from a List
+# ---------------------------
+
+li = [1, 2, 4, 5, 6]
+
+print(tuple(li))
+# Output:
+# (1, 2, 4, 5, 6)
+
+
+# ---------------------------
+# Tuple with Mixed Data Types
+# ---------------------------
+
+tup = (5, "Welcome", 7.5, True, [1, 2, 3], {"key": "value"})
+
+print(tup)
+# Output:
+# (5, 'Welcome', 7.5, True, [1, 2, 3], {'key': 'value'})
+
+
+# ============================================================
+# 22. ACCESSING TUPLE ELEMENTS
+# ============================================================
+
+# Tuple elements are accessed using indexes.
+# Positive indexing starts from 0.
+# Negative indexing starts from -1.
+
+
+fruits = ("apple", "banana", "orange")
+
+print(fruits[0])
+# Output:
+# apple
+
+print(fruits[-1])
+# Output:
+# orange
+
+
+
