@@ -2349,4 +2349,50 @@ print(len(numbers))
 # Output:
 # 4
 
+# max()
+
+numbers = (10, 30, 20)
+
+print(max(numbers))
+# Output:
+# 30
+
+
+# min()
+
+numbers = (10, 30, 20)
+
+print(min(numbers))
+# Output:
+# 10
+
+
+# sum()
+
+numbers = (10, 20, 30)
+
+print(sum(numbers))
+# Output:
+# 60
+
+
+# sorted()
+# Returns a sorted list, not a tuple.
+
+numbers = (30, 10, 20)
+
+print(sorted(numbers))
+# Output:
+# [10, 20, 30]
+
+
+# tuple()
+# Creates a tuple from an iterable.
+
+numbers = tuple([1, 2, 3])
+
+print(numbers)
+# Output:
+# (1, 2, 3)
+
 
