@@ -2308,3 +2308,45 @@ a, b, c = (1, 2, 3)
 # a, b = (1, 2, 3)
 
 
+# ---------------------------
+# Extended Unpacking
+# ---------------------------
+
+# * collects multiple remaining elements into a list.
+
+numbers = (1, 2, 3, 4, 5)
+
+a, *b = numbers
+
+print(a)
+# Output:
+# 1
+
+print(b)
+# Output:
+# [2, 3, 4, 5]
+
+
+# Key idea:
+#
+# Packing:
+# Multiple values -> One tuple
+#
+# Unpacking:
+# One tuple -> Multiple variables
+
+
+# ============================================================
+# 24. BUILT-IN FUNCTIONS FOR TUPLES
+# ============================================================
+
+
+# len()
+
+numbers = (10, 20, 30, 40)
+
+print(len(numbers))
+# Output:
+# 4
+
+
