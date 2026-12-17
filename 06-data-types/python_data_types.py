@@ -2442,3 +2442,53 @@ print(5 not in (1, 2, 3))
 # True
 
 
+# ---------------------------
+# Indexing
+# ---------------------------
+
+a = ("a", "b", "c")
+
+print(a[1])
+# Output:
+# b
+
+
+# ---------------------------
+# Slicing
+# ---------------------------
+
+a = (10, 20, 30, 40)
+
+print(a[1:3])
+# Output:
+# (20, 30)
+
+
+# Important:
+# Operations that produce modified sequences create new tuples.
+# They do not modify the original tuple.
+
+
+# ============================================================
+# 26. TUPLE METHODS
+# ============================================================
+
+# Tuples have only two built-in methods:
+#
+# 1. count()
+# 2. index()
+
+
+# ---------------------------
+# count()
+# ---------------------------
+
+# Returns the number of times a value appears.
+
+numbers = (1, 2, 2, 3, 2)
+
+print(numbers.count(2))
+# Output:
+# 3
+
+
