@@ -2492,3 +2492,54 @@ print(numbers.count(2))
 # 3
 
 
+# ---------------------------
+# index()
+# ---------------------------
+
+# Returns the index of the first occurrence.
+
+numbers = (10, 20, 30, 20)
+
+print(numbers.index(20))
+# Output:
+# 1
+
+
+# Remember:
+#
+# count() -> Counts occurrences.
+# index() -> Finds the first position.
+
+
+# Tuples do not have methods such as:
+#
+# append()
+# remove()
+# sort()
+# reverse()
+#
+# because tuples are immutable.
+
+
+# ============================================================
+# 27. LIST AND TUPLE CONVERSION
+# ============================================================
+
+
+# ---------------------------
+# Tuple to List
+# ---------------------------
+
+# Use list().
+
+numbers = (1, 2, 3)
+
+numbers_list = list(numbers)
+
+print(numbers_list)
+# Output:
+# [1, 2, 3]
+
+# The resulting list is mutable.
+
+
