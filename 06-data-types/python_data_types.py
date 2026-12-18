@@ -2543,3 +2543,41 @@ print(numbers_list)
 # The resulting list is mutable.
 
 
+# ---------------------------
+# List to Tuple
+# ---------------------------
+
+# Use tuple().
+
+numbers = [1, 2, 3]
+
+numbers_tuple = tuple(numbers)
+
+print(numbers_tuple)
+# Output:
+# (1, 2, 3)
+
+# another example
+
+fruits = ["Apple", "Banana", "Orange"]
+
+fruits_tuple = tuple(fruits)
+
+# Output:
+
+# (Apple, Banana, Orange)
+
+# The resulting tuple is immutable.
+
+
+# Why convert?
+#
+# Tuple -> List:
+# When modification is required.
+#
+# List -> Tuple:
+# When an immutable sequence is preferred.
+
+
+
+
