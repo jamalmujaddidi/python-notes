@@ -2627,5 +2627,61 @@ print(s)
 # {} creates an empty dictionary, not an empty set.
 
 
+# ---------------------------
+# Creating a Set using set()
+# ---------------------------
+
+s = set(["a", "b", "c"])
+
+print(sorted(s))
+# Output:
+# ['a', 'b', 'c']
+
+
+# set() removes duplicate values:
+
+s = set([1, 2, 2, 3, 3])
+
+print(sorted(s))
+# Output:
+# [1, 2, 3]
+
+
+# Note:
+# A set is unordered.
+# Do not rely on its printed or iteration order.
+
+
+# ============================================================
+# 29. HOMOGENEOUS AND HETEROGENEOUS COLLECTIONS
+# ============================================================
+
+# Lists, tuples and sets can contain both homogeneous
+# and heterogeneous elements.
+
+
+# ---------------------------
+# Homogeneous Collections
+# ---------------------------
+
+my_list = [10, 20, 30]
+my_tuple = (10, 20, 30)
+my_set = {10, 20, 30}
+
+
+# ---------------------------
+# Heterogeneous Collections
+# ---------------------------
+
+my_list = [10, "hello", 3.5]
+my_tuple = (10, "hello", 3.5)
+my_set = {10, "hello", 3.5}
+
+# Note:
+# Set elements must be hashable.
+# Mutable objects such as lists and dictionaries
+# cannot be placed directly inside a set.
+
+
 
 
