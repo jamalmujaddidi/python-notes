@@ -2579,5 +2579,53 @@ fruits_tuple = tuple(fruits)
 # When an immutable sequence is preferred.
 
 
+# ============================================================
+# 28. SETS (set)
+# ============================================================
+
+# A set is a built-in Python data type used to store
+# a collection of unique elements.
+#
+# Characteristics:
+#
+# 1. Contains unique elements.
+# 2. Unordered.
+# 3. Mutable.
+# 4. Does not support indexing or slicing.
+# 5. Supports fast membership testing.
+# 6. Uses hashing internally.
+#
+# Set elements must be hashable.
+
+
+# ---------------------------
+# Creating a Set
+# ---------------------------
+
+numbers = {1, 2, 3, 2, 1}
+
+print(numbers)
+# Output contains:
+# {1, 2, 3}
+#
+# Duplicate elements are automatically removed.
+# The displayed order may differ.
+
+
+# ---------------------------
+# Creating an Empty Set
+# ---------------------------
+
+s = set()
+
+print(s)
+# Output:
+# set()
+
+
+# Important:
+# {} creates an empty dictionary, not an empty set.
+
+
 
 
