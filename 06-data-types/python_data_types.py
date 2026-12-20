@@ -2730,5 +2730,61 @@ print(sorted(s))
 # [1, 2, 3, 4, 5, 6]
 
 
+# ---------------------------
+# union()
+# ---------------------------
+
+# Returns a new set containing all unique elements
+# from both sets.
+
+a = {"x", "y"}
+b = {"y", "z"}
+
+u = a.union(b)
+
+print(sorted(u))
+# Output:
+# ['x', 'y', 'z']
+
+
+# ---------------------------
+# intersection()
+# ---------------------------
+
+# Returns the elements common to both sets.
+
+a = {1, 2, 3}
+b = {2, 3, 4}
+
+i = a.intersection(b)
+
+print(sorted(i))
+# Output:
+# [2, 3]
+
+
+# ---------------------------
+# difference()
+# ---------------------------
+
+# Returns elements in the first set that are not in the second.
+
+a = {1, 2, 3}
+b = {2, 3, 4}
+
+d = a.difference(b)
+
+print(sorted(d))
+# Output:
+# [1]
+
+
+# Direction matters:
+
+print(sorted(b.difference(a)))
+# Output:
+# [4]
+
+
 
 
