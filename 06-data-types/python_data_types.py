@@ -2683,5 +2683,52 @@ my_set = {10, "hello", 3.5}
 # cannot be placed directly inside a set.
 
 
+# ============================================================
+# 30. SET METHODS
+# ============================================================
+
+
+# ---------------------------
+# add()
+# ---------------------------
+
+# Adds one element to a set.
+# If the element already exists, nothing changes.
+
+s = {"a", "b", "c"}
+
+s.add("d")
+
+print(sorted(s))
+# Output:
+# ['a', 'b', 'c', 'd']
+
+
+# ---------------------------
+# update()
+# ---------------------------
+
+# Adds elements from one or more iterables.
+
+s = {1, 2, 3}
+
+s.update({4, 5})
+
+print(sorted(s))
+# Output:
+# [1, 2, 3, 4, 5]
+
+
+# It also accepts a list:
+
+s = {1, 2, 3}
+
+s.update([4, 5, 6])
+
+print(sorted(s))
+# Output:
+# [1, 2, 3, 4, 5, 6]
+
+
 
 
