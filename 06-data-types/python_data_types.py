@@ -2786,5 +2786,63 @@ print(sorted(b.difference(a)))
 # [4]
 
 
+# ---------------------------
+# remove()
+# ---------------------------
+
+# Removes a specified element.
+#
+# If the element does not exist, KeyError is raised.
+
+s = {1, 2, 3}
+
+s.remove(2)
+
+print(sorted(s))
+# Output:
+# [1, 3]
+
+
+# ---------------------------
+# discard()
+# ---------------------------
+
+# Removes a specified element if it exists.
+#
+# If the element does not exist, no error is raised.
+
+s = {1, 2, 3}
+
+s.discard(2)
+s.discard(10)
+
+print(sorted(s))
+# Output:
+# [1, 3]
+
+
+# ---------------------------
+# pop()
+# ---------------------------
+
+# Removes and returns an arbitrary element.
+#
+# A set is unordered, so we cannot choose which element
+# will be removed.
+
+s = {10, 20, 30}
+
+removed = s.pop()
+
+print("Removed:", removed)
+print("Remaining:", sorted(s))
+
+# Possible output:
+# Removed: 10
+# Remaining: [20, 30]
+#
+# The actual removed element may differ.
+
+
 
 
