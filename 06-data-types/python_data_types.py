@@ -2844,5 +2844,56 @@ print("Remaining:", sorted(s))
 # The actual removed element may differ.
 
 
+# ---------------------------
+# clear()
+# ---------------------------
+
+# Removes all elements.
+# The set object still exists.
+
+s = {1, 2, 3}
+
+s.clear()
+
+print(s)
+# Output:
+# set()
+
+
+# ---------------------------
+# copy()
+# ---------------------------
+
+# Creates a shallow copy of a set.
+
+s = {1, 2, 3}
+
+new_s = s.copy()
+
+new_s.add(4)
+
+print(sorted(s))
+# Output:
+# [1, 2, 3]
+
+print(sorted(new_s))
+# Output:
+# [1, 2, 3, 4]
+
+
+# ---------------------------
+# del Statement
+# ---------------------------
+
+# del removes the variable reference.
+# It does not empty the set.
+
+s = {1, 2, 3}
+
+del s
+
+# Accessing s now would raise NameError.
+
+
 
 
