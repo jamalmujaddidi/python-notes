@@ -2944,5 +2944,51 @@ print(sum(s))
 # 100
 
 
+# ---------------------------
+# sorted()
+# ---------------------------
+
+# Returns a list in sorted order, not a set.
+
+s = {40, 10, 30, 20}
+
+print(sorted(s))
+# Output:
+# [10, 20, 30, 40]
+
+
+# ---------------------------
+# any()
+# ---------------------------
+
+# Returns True if at least one element is truthy.
+
+s = {0, 0, 5}
+
+print(any(s))
+# Output:
+# True
+
+
+# ---------------------------
+# all()
+# ---------------------------
+
+# Returns True if all elements are truthy.
+
+s = {1, 2, 3}
+
+print(all(s))
+# Output:
+# True
+
+
+s = {1, 0, 3}
+
+print(all(s))
+# Output:
+# False
+
+
 
 
