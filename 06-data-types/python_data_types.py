@@ -2990,5 +2990,58 @@ print(all(s))
 # False
 
 
+# ---------------------------
+# set()
+# ---------------------------
+
+# Converts an iterable into a set.
+
+s = set([1, 2, 2, 3])
+
+print(sorted(s))
+# Output:
+# [1, 2, 3]
+
+
+# ============================================================
+# 32. SET OPERATORS
+# ============================================================
+
+# Sets and frozensets support the following operations.
+
+
+a = {1, 2, 3}
+b = {2, 3, 4}
+
+
+# ---------------------------
+# Membership
+# ---------------------------
+
+print(2 in a)
+# Output:
+# True
+
+print(5 not in a)
+# Output:
+# True
+
+
+# ---------------------------
+# Equality
+# ---------------------------
+
+print({1, 2, 3} == {3, 2, 1})
+# Output:
+# True
+
+print({1, 2} != {1, 2, 3})
+# Output:
+# True
+
+
+# Set equality does not depend on element order.
+
+
 
 
