@@ -3043,5 +3043,51 @@ print({1, 2} != {1, 2, 3})
 # Set equality does not depend on element order.
 
 
+# ---------------------------
+# Subset (<=)
+# ---------------------------
+
+# a <= b means a is a subset of b.
+
+a = {1, 2}
+b = {1, 2, 3}
+
+print(a <= b)
+# Output:
+# True
+
+
+# ---------------------------
+# Proper Subset (<)
+# ---------------------------
+
+# A is a proper subset of B when:
+# Every element of A is in B, and A is not equal to B.
+
+print(a < b)
+# Output:
+# True
+
+
+# ---------------------------
+# Superset (>=)
+# ---------------------------
+
+# a >= b means a is a superset of b.
+
+print(b >= a)
+# Output:
+# True
+
+
+# ---------------------------
+# Proper Superset (>)
+# ---------------------------
+
+print(b > a)
+# Output:
+# True
+
+
 
 
