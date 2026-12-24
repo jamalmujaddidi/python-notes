@@ -3089,5 +3089,56 @@ print(b > a)
 # True
 
 
+# ---------------------------
+# Union (|)
+# ---------------------------
+
+print(sorted(a | b))
+# Output:
+# [1, 2, 3]
+
+
+# ---------------------------
+# Intersection (&)
+# ---------------------------
+
+print(sorted(a & b))
+# Output:
+# [1, 2]
+
+
+# ---------------------------
+# Difference (-)
+# ---------------------------
+
+print(sorted(a - b))
+# Output:
+# []
+
+
+# ---------------------------
+# Symmetric Difference (^)
+# ---------------------------
+
+# Returns elements present in either set but not in both.
+
+print(sorted(a ^ b))
+# Output:
+# [3]
+
+# another Example of symmetric Difference 
+
+x = {"apple", "banana","orange"}
+
+y = {"apple"}
+
+print (sorted(x ^ y))
+
+# Output:
+
+# [banana , orange]
+
+
+
 
 
