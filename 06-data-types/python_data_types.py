@@ -3126,7 +3126,7 @@ print(sorted(a ^ b))
 # Output:
 # [3]
 
-# another Example of symmetric Difference 
+# another Example of symmetric Difference
 
 x = {"apple", "banana","orange"}
 
@@ -3138,6 +3138,53 @@ print (sorted(x ^ y))
 
 # [banana , orange]
 
+
+
+# ============================================================
+# 33. HASHING AND HASH COLLISIONS
+# ============================================================
+
+# Python sets and dictionaries use hash tables internally.
+#
+# Hashing is a technique that uses a hash function to produce
+# a hash value for an object.
+#
+# Hash values help hash tables locate stored elements efficiently.
+#
+# Important components:
+#
+# 1. Data / Key
+# 2. Hash Function
+# 3. Hash Value
+# 4. Hash Table
+
+
+# ---------------------------
+# Example of a Simplified Hash Function
+# ---------------------------
+
+# For teaching purposes, suppose we use:
+#
+# hash function = key % 10
+#
+# This is a simplified example, not Python's actual
+# built-in hash algorithm.
+
+
+key1 = 27
+key2 = 37
+
+print(key1 % 10)
+# Output:
+# 7
+
+print(key2 % 10)
+# Output:
+# 7
+
+
+# Both keys map to the same index.
+# This is called a HASH COLLISION.
 
 
 
