@@ -3230,5 +3230,72 @@ print(key2 % 10)
 # implementation of Python's built-in set.
 
 
+# ============================================================
+# 34. FROZEN SETS (frozenset)
+# ============================================================
+
+# A frozenset is an immutable version of a set.
+#
+# Once created, its elements cannot be added or removed.
+#
+# It is created using the frozenset() constructor.
+
+
+# ---------------------------
+# Normal Set
+# ---------------------------
+
+s = set(["a", "b", "c"])
+
+s.add("d")
+
+print(sorted(s))
+# Output:
+# ['a', 'b', 'c', 'd']
+
+
+s.remove("b")
+
+print(sorted(s))
+# Output:
+# ['a', 'c', 'd']
+
+
+# ---------------------------
+# Frozen Set
+# ---------------------------
+
+fs = frozenset(["e", "f", "g"])
+
+print(sorted(fs))
+# Output:
+# ['e', 'f', 'g']
+
+
+# frozenset does not have add() or remove() methods.
+
+
+# Demonstrating add() error safely:
+
+try:
+    fs.add("h")
+except AttributeError as error:
+    print(type(error).__name__, error)
+
+# Output:
+# AttributeError 'frozenset' object has no attribute 'add'
+
+
+# Demonstrating remove() error safely:
+
+try:
+    fs.remove("f")
+except AttributeError as error:
+    print(type(error).__name__, error)
+
+# Output:
+# AttributeError 'frozenset' object has no attribute 'remove'
+
+
 
 
