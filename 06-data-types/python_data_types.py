@@ -3187,5 +3187,48 @@ print(key2 % 10)
 # This is called a HASH COLLISION.
 
 
+# ---------------------------
+# What is a Collision?
+# ---------------------------
+
+# A collision occurs when two or more different keys
+# are mapped to the same hash-table location.
+
+
+# Example:
+#
+# 27 % 10 = 7
+# 37 % 10 = 7
+#
+# Both map to index 7.
+
+
+# ---------------------------
+# Separate Chaining
+# ---------------------------
+
+# Separate chaining is one general technique for
+# resolving collisions in hash tables.
+#
+# In this technique, multiple elements mapped to the
+# same index are stored together, often in a linked list.
+#
+# Example:
+#
+# Hash function = key % 5
+# Elements = 12, 15, 22, 25, 37
+#
+# Index 0:
+# 15 -> 25
+#
+# Index 2:
+# 12 -> 22 -> 37
+#
+# Important:
+# Separate chaining is a general hash-table technique.
+# It should not be assumed to describe the internal
+# implementation of Python's built-in set.
+
+
 
 
