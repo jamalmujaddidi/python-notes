@@ -3349,5 +3349,65 @@ print(student)
 # The key and value are separated by a colon.
 
 
+# ---------------------------
+# Creating an Empty Dictionary
+# ---------------------------
+
+student = {}
+
+print(student)
+# Output:
+# {}
+
+
+# Important:
+# {} creates an empty dictionary, not an empty set.
+#
+# Empty set:
+# s = set()
+
+
+# ---------------------------
+# Using dict() Constructor
+# ---------------------------
+
+student = dict(name="John Smith", age=20, grade="A")
+
+print(student)
+# Output:
+# {'name': 'John Smith', 'age': 20, 'grade': 'A'}
+
+
+# ============================================================
+# 36. ACCESSING DICTIONARY ITEMS
+# ============================================================
+
+
+student = {
+    "name": "John Smith",
+    "age": 20,
+    "grade": "A"
+}
+
+
+# ---------------------------
+# Accessing Values Using []
+# ---------------------------
+
+# The key is placed inside square brackets.
+
+print(student["name"])
+# Output:
+# John Smith
+
+print(student["age"])
+# Output:
+# 20
+
+
+# Important:
+# If the requested key does not exist, [] raises KeyError.
+
+
 
 
