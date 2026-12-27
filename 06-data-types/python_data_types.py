@@ -3409,5 +3409,40 @@ print(student["age"])
 # If the requested key does not exist, [] raises KeyError.
 
 
+# ---------------------------
+# Accessing Values Using get()
+# ---------------------------
+
+# get() returns the value associated with a key.
+#
+# If the key does not exist, it returns None by default.
+
+
+name = student.get("name")
+
+print(name)
+# Output:
+# John Smith
+
+
+address = student.get("address")
+
+print(address)
+# Output:
+# None
+
+
+# Providing a default value:
+
+address = student.get("address", "Not Found")
+
+print(address)
+# Output:
+# Not Found
+
+
+
+
+
 
 
