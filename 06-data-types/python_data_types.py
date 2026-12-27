@@ -3297,5 +3297,57 @@ except AttributeError as error:
 # AttributeError 'frozenset' object has no attribute 'remove'
 
 
+# ============================================================
+# 35. DICTIONARIES (dict)
+# ============================================================
+
+# A dictionary is a mutable and ordered data structure
+# that stores information in key-value pairs.
+#
+# Characteristics:
+#
+# 1. Mutable
+# 2. Ordered (insertion order is preserved)
+# 3. Stores key-value pairs
+# 4. Keys must be unique
+# 5. Keys must be hashable
+# 6. Values can have any data type
+# 7. Values can be duplicated
+#
+# Dictionaries are useful when data needs to be accessed
+# using meaningful keys instead of numeric indexes.
+#
+# Important:
+# Keys must be hashable, not simply immutable.
+# Strings, numbers and suitable tuples can be dictionary keys.
+# Lists and dictionaries cannot be used as dictionary keys.
+
+
+# ---------------------------
+# Creating a Dictionary
+# ---------------------------
+
+
+# 1. Using Curly Braces {}
+
+student = {
+    "name": "John Smith",
+    "age": 20,
+    "grade": "A"
+}
+
+print(student)
+# Output:
+# {'name': 'John Smith', 'age': 20, 'grade': 'A'}
+
+
+# Key-value pairs:
+#
+# key: value
+#
+# Each pair is separated by a comma.
+# The key and value are separated by a colon.
+
+
 
 
