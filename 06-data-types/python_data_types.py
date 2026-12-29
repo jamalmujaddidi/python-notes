@@ -3498,6 +3498,48 @@ print(items)
 
 
 
+# ============================================================
+# 38. DICTIONARY MODIFICATION METHODS
+# ============================================================
+
+
+# ---------------------------
+# update()
+# ---------------------------
+
+# Adds new key-value pairs or modifies existing ones.
+
+
+# Adding new items:
+
+student = {
+    "name": "John Smith",
+    "age": 20
+}
+
+student.update({"grade": "A", "city": "Kabul"})
+
+print(student)
+# Output:
+# {'name': 'John Smith', 'age': 20,
+#  'grade': 'A', 'city': 'Kabul'}
+
+
+# Updating an existing key:
+
+student = {
+    "name": "John Smith",
+    "age": 20
+}
+
+student.update({"age": 21})
+
+print(student)
+# Output:
+# {'name': 'John Smith', 'age': 21}
+
+
+
 
 
 
