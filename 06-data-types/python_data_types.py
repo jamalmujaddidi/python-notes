@@ -3441,6 +3441,61 @@ print(address)
 # Not Found
 
 
+# ============================================================
+# 37. DICTIONARY VIEW METHODS
+# ============================================================
+
+# keys()   -> Returns a view of dictionary keys.
+# values() -> Returns a view of dictionary values.
+# items()  -> Returns a view of key-value pairs.
+
+
+student = {
+    "name": "John Smith",
+    "age": 20,
+    "grade": "A"
+}
+
+
+# ---------------------------
+# keys()
+# ---------------------------
+
+keys = student.keys()
+
+print(keys)
+# Output:
+# dict_keys(['name', 'age', 'grade'])
+
+
+# ---------------------------
+# values()
+# ---------------------------
+
+values = student.values()
+
+print(values)
+# Output:
+# dict_values(['John Smith', 20, 'A'])
+
+
+# ---------------------------
+# items()
+# ---------------------------
+
+items = student.items()
+
+print(items)
+# Output:
+# dict_items([('name', 'John Smith'), ('age', 20),
+#             ('grade', 'A')])
+
+
+# Important:
+# These methods return dynamic view objects,
+# not ordinary lists.
+
+
 
 
 
