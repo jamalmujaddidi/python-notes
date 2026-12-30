@@ -3539,6 +3539,56 @@ print(student)
 # {'name': 'John Smith', 'age': 21}
 
 
+# ---------------------------
+# setdefault()
+# ---------------------------
+
+# Returns the value of a key.
+#
+# If the key does not exist, inserts the key
+# with the specified default value.
+
+
+student = {
+    "name": "John Smith",
+    "age": 20
+}
+
+grade = student.setdefault("grade", "A")
+
+print(grade)
+# Output:
+# A
+
+print(student)
+# Output:
+# {'name': 'John Smith', 'age': 20, 'grade': 'A'}
+
+
+# ---------------------------
+# pop()
+# ---------------------------
+
+# Removes a specified key and returns its value.
+
+
+student = {
+    "name": "John Smith",
+    "age": 20,
+    "grade": "A"
+}
+
+age = student.pop("age")
+
+print("Removed value:", age)
+# Output:
+# Removed value: 20
+
+print("Dictionary:", student)
+# Output:
+# Dictionary: {'name': 'John Smith', 'grade': 'A'}
+
+
 
 
 
