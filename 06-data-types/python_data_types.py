@@ -3589,6 +3589,49 @@ print("Dictionary:", student)
 # Dictionary: {'name': 'John Smith', 'grade': 'A'}
 
 
+# ---------------------------
+# popitem()
+# ---------------------------
+
+# Removes and returns the last inserted key-value pair.
+
+student = {
+    "name": "John Smith",
+    "age": 20,
+    "grade": "A"
+}
+
+item = student.popitem()
+
+print("Removed item:", item)
+# Output:
+# Removed item: ('grade', 'A')
+
+print("Dictionary:", student)
+# Output:
+# Dictionary: {'name': 'John Smith', 'age': 20}
+
+
+# ---------------------------
+# clear()
+# ---------------------------
+
+# Removes all key-value pairs.
+# The dictionary still exists.
+
+student = {
+    "name": "John Smith",
+    "age": 20,
+    "grade": "A"
+}
+
+student.clear()
+
+print(student)
+# Output:
+# {}
+
+
 
 
 
