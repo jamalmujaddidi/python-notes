@@ -3684,6 +3684,54 @@ student = {
 
 
 
+# ---------------------------
+# len()
+# ---------------------------
+
+# Returns the number of key-value pairs.
+
+print(len(student))
+# Output:
+# 3
+
+
+# ---------------------------
+# max()
+# ---------------------------
+
+# Returns the largest key according to comparison rules.
+
+print(max(student))
+# Output:
+# name
+
+
+# ---------------------------
+# min()
+# ---------------------------
+
+# Returns the smallest key according to comparison rules.
+
+print(min(student))
+# Output:
+# age
+
+
+# ---------------------------
+# sorted()
+# ---------------------------
+
+# Returns a list containing sorted dictionary keys.
+
+print(sorted(student))
+# Output:
+# ['age', 'grade', 'name']
+
+
+# Important:
+# sorted() returns a list, not a dictionary.
+
+
 
 
 
