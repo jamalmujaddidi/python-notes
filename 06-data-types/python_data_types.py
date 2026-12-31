@@ -3632,6 +3632,58 @@ print(student)
 # {}
 
 
+# ---------------------------
+# copy()
+# ---------------------------
+
+# Creates a shallow copy of the dictionary.
+
+student = {
+    "name": "John Smith",
+    "age": 20,
+    "grade": "A"
+}
+
+student_copy = student.copy()
+
+student_copy["age"] = 21
+
+print("Original:", student)
+# Output:
+# Original: {'name': 'John Smith', 'age': 20, 'grade': 'A'}
+
+print("Copy:", student_copy)
+# Output:
+# Copy: {'name': 'John Smith', 'age': 21, 'grade': 'A'}
+
+
+# Important:
+# The original and copied dictionaries are separate
+# dictionary objects.
+#
+# copy() is a shallow copy.
+
+
+# ============================================================
+# 39. BUILT-IN FUNCTIONS USED WITH DICTIONARIES
+# ============================================================
+
+# Important:
+# When built-in functions such as len(), max(), min()
+# and sorted() are used directly on a dictionary,
+# they operate on its keys by default.
+#
+# To operate on values, use dictionary.values().
+
+
+student = {
+    "name": "Smith",
+    "age": 20,
+    "grade": "A"
+}
+
+
+
 
 
 
