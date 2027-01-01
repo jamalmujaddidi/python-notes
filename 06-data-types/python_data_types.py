@@ -3781,6 +3781,48 @@ print("city" not in student)
 # True
 
 
+# ---------------------------
+# Equality (==)
+# ---------------------------
+
+# Checks whether dictionaries contain the same key-value pairs.
+# Their insertion order does not affect equality.
+
+
+student1 = {
+    "name": "Smith",
+    "age": 20
+}
+
+student2 = {
+    "age": 20,
+    "name": "Smith"
+}
+
+print(student1 == student2)
+# Output:
+# True
+
+
+# ---------------------------
+# Not Equal (!=)
+# ---------------------------
+
+student1 = {
+    "name": "Smith",
+    "age": 20
+}
+
+student2 = {
+    "name": "Smith",
+    "age": 21
+}
+
+print(student1 != student2)
+# Output:
+# True
+
+
 
 
 
