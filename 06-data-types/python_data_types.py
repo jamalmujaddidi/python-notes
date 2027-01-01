@@ -3732,6 +3732,55 @@ print(sorted(student))
 # sorted() returns a list, not a dictionary.
 
 
+# ============================================================
+# 40. DICTIONARY OPERATORS
+# ============================================================
+
+
+student = {
+    "name": "Smith",
+    "age": 20,
+    "grade": "A"
+}
+
+
+# ---------------------------
+# Membership: in
+# ---------------------------
+
+# Checks whether a key exists in the dictionary.
+
+print("name" in student)
+# Output:
+# True
+
+
+print("Smith" in student)
+# Output:
+# False
+
+
+# Important:
+# Membership testing directly on a dictionary
+# checks keys, not values.
+
+
+# To check dictionary values:
+
+print("Smith" in student.values())
+# Output:
+# True
+
+
+# ---------------------------
+# Membership: not in
+# ---------------------------
+
+print("city" not in student)
+# Output:
+# True
+
+
 
 
 
